@@ -1,0 +1,1 @@
+so basically a double pager with a parent div encapsulating the two chi;d divs with side by side flex box
